@@ -25,3 +25,30 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  transform: translateY(-160%);
+  border: 1px solid #047857;
+  border-radius: 10px;
+  padding: 12px 16px;
+  background: #ffffff;
+  color: #064e3b;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 18%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+[data-theme="dark"] .skip-link {
+  border-color: #34d399;
+  background: #10231d;
+  color: #d1fae5;
+}
