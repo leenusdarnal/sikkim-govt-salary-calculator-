@@ -95,7 +95,9 @@
   <meta name="description" content="A transparent, source-backed salary calculator for Government of Sikkim employees." />
 </svelte:head>
 
-<main class="shell">
+<a class="skip-link" href="#main">Skip to calculator</a>
+
+<main class="shell" id="main" tabindex="-1">
   <header class="topbar">
     <a class="brand" href="#main" aria-label="Sikkim Salary Calculator home">
       <span class="mark" aria-hidden="true">₹</span>
@@ -125,7 +127,7 @@
     </div>
   </header>
 
-  <section class="intro" id="main">
+  <section class="intro">
     <p class="eyebrow">For Government of Sikkim employees</p>
     <h1>Understand your salary,<br class="desktop-break" /> component by component.</h1>
     <p class="lead">Enter the amounts from your current pay details to see a simple monthly estimate. Verified pay-matrix rates and official rules are being added separately.</p>
